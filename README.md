@@ -2,7 +2,7 @@
 
 An end-to-end **unsupervised machine learning** project that groups 2,240 e-commerce customers into four behaviour-based segments, and an interactive **Streamlit app** to explore the segments and assign new customers to them.
 
-**Live app:** [_add your Streamlit link here_ ](https://smartcart-segmentation-vk18.streamlit.app/) 
+**Live app:** [link here](https://smartcart-segmentation-vk18.streamlit.app/) 
 **Notebook:** [`smartcart.ipynb`](smartcart.ipynb)  
 
 ![Overview](docs/overview.png)
